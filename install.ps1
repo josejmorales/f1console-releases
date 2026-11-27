@@ -1,7 +1,7 @@
 # Installs the latest F1 Console release (Windows, 64-bit).
 #
 # F1 Console is a folder (the program plus the files it loads), installed to %LOCALAPPDATA%\f1console, and that folder
-# is added to your user PATH so that typing `f1console` works.
+# is added to your user PATH so that typing `f1console` works. `f1console uninstall` removes both.
 #
 # This file is published from the f1console-releases repo; keep the two copies the same.
 $ErrorActionPreference = "Stop"

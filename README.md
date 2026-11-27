@@ -53,9 +53,15 @@ run `login` once to save it. The first `predict` downloads past race weekends an
 
 ## Update
 
-Run the install command again. Your settings are kept.
+Type `update` in F1 Console (`update check` only looks). It tells you at startup when a new version is out, and
+checks every download against the release's `SHA256SUMS`. Your settings are kept.
 
 ## Uninstall
+
+Type `uninstall`. It shows what it will remove and asks before deleting anything: the program, the race data it
+downloaded and its PATH entry, and, only if you say yes, your settings (including a saved OpenF1 login).
+
+To do it by hand instead:
 
 macOS:
 
